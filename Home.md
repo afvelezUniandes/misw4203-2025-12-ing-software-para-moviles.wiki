@@ -15,7 +15,7 @@ Bienvenidos al repositorio del Team 2 de Ingeniería de Software para Aplicacion
 | García Arias   | Jose Daniel | jd.garciaa1@uniandes.edu.co |
 
 ## Acuerdos del equipo
-El equipo tendrá una un horario de reunión todos los lunes de 6:00pm a 7:00 pm. Además, las reglas de trabajo definidas son:
+El equipo tendrá un horario de reunión todos los lunes de 6:00pm a 7:00 pm. Además, las reglas de trabajo definidas son:
 1. Todos los integrantes se comprometen a llegar 5 minutos antes de las reuniones
 acordadas para garantizar el inicio puntual de las sesiones.
 2. Utilizaremos un grupo de WhatsApp como principal medio de comunicación
