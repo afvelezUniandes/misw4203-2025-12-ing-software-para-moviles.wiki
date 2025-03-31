@@ -5,3 +5,5 @@ El backlog se encuentra disponible en: [Backlog](https://github.com/users/afvele
 [Acta 01](https://drive.google.com/file/d/1f7Zog-anlUip0DxsNMpPd0EfZHK-SMh4/view?usp=sharing)
 
 # Diseño UI
+
+[Navegación] (https://www.figma.com/proto/Oun5rqvOi5Q5bmA6z7mgSO/VinylWave?node-id=0-1&t=3ofP3QHp1EDRmGVw-1)
