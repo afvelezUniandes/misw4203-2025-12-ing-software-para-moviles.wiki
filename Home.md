@@ -29,5 +29,5 @@ calidad requeridos, revisándolos en conjunto antes de su presentación.
 aportes de todos los integrantes. Las decisiones se tomarán de manera
 democrática y consensuada.
 
-Se comparte, además, el [documento](https://drive.google.com/file/d/1DhB-koVF-FN8KhtbDfPnVrcL99DLa3F-/view?usp=sharing) con la información del equipo, los acuerdos y la metodología de trabajo
+Se comparte, además, el [documento](https://drive.google.com/file/d/1-Uje9VwWdJlObtnSA3DSGLzxgnPgcKfx/view?usp=sharing) con la información del equipo, los acuerdos y la metodología de trabajo
 
