@@ -6,7 +6,7 @@ El backlog se encuentra disponible en: [Backlog](https://github.com/users/afvele
 
 # Diseño UI
 
-[Figma UI](https://www.figma.com/proto/Oun5rqvOi5Q5bmA6z7mgSO/VinylWave?node-id=0-1&t=3ofP3QHp1EDRmGVw-1)
+El diseño de UI se encuentra disponible en [Figma UI](https://www.figma.com/proto/Oun5rqvOi5Q5bmA6z7mgSO/VinylWave?node-id=0-1&t=3ofP3QHp1EDRmGVw-1)
 
 # Diseño UX
-[Figma UX](https://www.figma.com/proto/TIHGZmP7unxmrnfOPrysbt/Vinilos-UX?node-id=0-1&t=asmp9yXGSC53OBJY-1)
+El prototipo navegable se encuentra disponible en [Figma UX](https://www.figma.com/proto/TIHGZmP7unxmrnfOPrysbt/Vinilos-UX?node-id=0-1&t=asmp9yXGSC53OBJY-1)
