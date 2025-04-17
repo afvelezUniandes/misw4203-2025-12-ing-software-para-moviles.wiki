@@ -1,0 +1,1 @@
+# Diseño arquitectónico y estrategia de pruebas
