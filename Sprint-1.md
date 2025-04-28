@@ -18,3 +18,5 @@ También se evidencia su correcta ejecución por consola:
 
 ![image](https://github.com/user-attachments/assets/77df2e03-7678-4c07-9b5c-d3ff9933d003)
 
+No se evidencian issues en el desarrollo de la HU01 Y HU02.
+
