@@ -2,4 +2,4 @@
 
 ## Burn Down Chart
 
-<img width="495" alt="image" src="https://github.com/user-attachments/assets/59cd0333-a3a2-4a87-a90a-40599b8da9f2" />
+<img width="1141" alt="image" src="https://github.com/user-attachments/assets/184f0ffe-4fae-4c55-bf53-b8f82a21b775" />
