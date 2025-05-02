@@ -14,7 +14,7 @@ Como se puede observar en el Burn Down Chart, el equipo mantuvo un ritmo constan
 
 Durante la iteración 1, nuestro equipo logró implementar completamente las historias de usuario HU01 (Consultar catálogo de álbumes) y HU02 (Consultar la información detallada de un álbum), cumpliendo con todos los objetivos planteados inicialmente. Entre los principales logros destacan:
 
-1. **🚀 Implementación completa de las funcionalidades core**: Se desarrollaron exitosamente las dos historias de usuario planificadas, permitiendo a los usuarios visualizar el catálogo de álbumes y consultar información detallada de cada álbum.
+1. **🚀 Implementación completa de las funcionalidades**: Se desarrollaron exitosamente las dos historias de usuario planificadas, permitiendo a los usuarios visualizar el catálogo de álbumes y consultar información detallada de cada álbum.
 
 2. **🏗️ Aplicación de patrones arquitectónicos**: Se implementó correctamente el patrón MVVM junto con Repository y Service Adapter, estableciendo una base sólida para el desarrollo futuro.
 
