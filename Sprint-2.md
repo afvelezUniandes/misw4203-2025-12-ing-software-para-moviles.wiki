@@ -41,4 +41,4 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 2. **📱 Optimizar la comunicación**: Establecer horarios específicos para actualizar el estado de las tareas y responder mensajes importantes dentro del equipo.
 
 # Evidencias de reunión
-[Acta 5](https://drive.google.com/file/d/138aUpYkeR4j4hMW8LSDEHhhSLgstW1QP/view)
+[Acta 05](https://drive.google.com/file/d/138aUpYkeR4j4hMW8LSDEHhhSLgstW1QP/view)
