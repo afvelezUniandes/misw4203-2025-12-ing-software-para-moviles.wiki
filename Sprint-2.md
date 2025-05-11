@@ -42,3 +42,4 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 
 # Evidencias de reunión
 [Acta 05](https://drive.google.com/file/d/138aUpYkeR4j4hMW8LSDEHhhSLgstW1QP/view)
+[Acta 06] (https://drive.google.com/file/d/1vYlIMTSVcHR0LsCUbnRJCmaRUhSnd-Mc/view?usp=sharing)
