@@ -48,3 +48,9 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 Para la estrategia de pruebas se definieron casos de prueba de extremo a extremo haciendo uso de Espresso en Android Studio. A continuación se evidencia su funcionamiento y en el siguiente video:
 
 - [Video a Youtube](https://youtu.be/KksxJDNbE24)
+
+También se evidencia su correcta ejecución por consola:
+
+![image](https://github.com/user-attachments/assets/dcb38d28-b3d1-46a2-ac4f-b9175d0ae19b)
+
+No se evidencian issues en el desarrollo de la HU03, HU04 Y HU05.
