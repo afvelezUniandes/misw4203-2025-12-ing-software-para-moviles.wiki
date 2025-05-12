@@ -44,3 +44,7 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 [Acta 05](https://drive.google.com/file/d/138aUpYkeR4j4hMW8LSDEHhhSLgstW1QP/view)
 
 [Acta 06](https://drive.google.com/file/d/1vYlIMTSVcHR0LsCUbnRJCmaRUhSnd-Mc/view)
+
+Para la estrategia de pruebas se definieron casos de prueba de extremo a extremo haciendo uso de Espresso en Android Studio. A continuación se evidencia su funcionamiento y en el siguiente video:
+
+- [Video a Youtube](https://youtu.be/KksxJDNbE24)
