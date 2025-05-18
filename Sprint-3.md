@@ -2,7 +2,8 @@
 
 ## 📊 Burn Down Chart
 
-![image](https://github.com/user-attachments/assets/6e462fb4-2840-43e3-ad13-a0636babef0e)
+![burndownchart - it2](https://github.com/user-attachments/assets/7622aa03-e29c-4f78-9b58-fd6debba8904)
+
 
 ## 📈 Análisis del Burn Down Chart
 
