@@ -7,39 +7,46 @@
 
 ## 📈 Análisis del Burn Down Chart
 
-Como se puede observar en el Burn Down Chart, el equipo mantuvo un ritmo constante de desarrollo durante la iteración. Completamos las 2 historias de usuario principales (HU01 y HU02) y sus respectivas pruebas automatizadas, alcanzando los 8 puntos estimados para esta iteración. La línea de progreso real muestra cómo fuimos completando el trabajo de manera gradual, con un ligero retraso inicial que fue compensado en la última parte de la iteración.
+Como se puede observar en el Burn Down Chart, el equipo mantuvo un ritmo de desarrollo diferente al ideal durante la iteración 2. Completamos las 3 historias de usuario planificadas (HU03, HU04 y HU05) junto con las optimizaciones y pruebas requeridas, alcanzando los 15 puntos estimados para esta iteración.
+
+La línea de progreso real muestra que durante los primeros días nos mantuvimos en los 15 puntos iniciales, dedicando tiempo a la investigación y configuración de las optimizaciones. A partir del día 7, comenzamos a avanzar con mayor velocidad, completando el trabajo de manera constante hasta finalizar todas las tareas justo al término de la iteración.
 
 ## 🔍 Texto Retrospectivo de la Iteración 1
 
 ### ✅ Logros
 
-Durante la iteración 1, nuestro equipo logró implementar completamente las historias de usuario HU01 (Consultar catálogo de álbumes) y HU02 (Consultar la información detallada de un álbum), cumpliendo con todos los objetivos planteados inicialmente. Entre los principales logros destacan:
+Durante la iteración 2, nuestro equipo logró implementar completamente las historias de usuario HU03 (Consultar el listado de artistas), HU04 (Consultar la información detallada de un artista) y HU05 (Consultar listado de coleccionistas), cumpliendo con todos los objetivos planteados inicialmente. Entre los principales logros destacan:
 
-1. **🚀 Implementación completa de las funcionalidades**: Se desarrollaron exitosamente las dos historias de usuario planificadas, permitiendo a los usuarios visualizar el catálogo de álbumes y consultar información detallada de cada álbum.
+🚀 Implementación completa de funcionalidades: Se desarrollaron exitosamente las tres historias de usuario planificadas, ampliando significativamente las capacidades de la aplicación.
 
-2. **🏗️ Aplicación de patrones arquitectónicos**: Se implementó correctamente el patrón MVVM junto con Repository y Service Adapter, estableciendo una base sólida para el desarrollo futuro.
+⚡ Optimización de rendimiento: Se aplicaron micro-optimizaciones utilizando Lint de Android y se implementaron hilos/co-rutinas para evitar ANRs, mejorando notablemente el desempeño de la aplicación.
 
-3. **📝 Documentación exhaustiva**: Se actualizó el README con instrucciones detalladas para la instalación y configuración local, y se documentó el diseño arquitectónico en la wiki.
+🧪 Pruebas automatizadas robustas: Se implementaron pruebas E2E con Espresso para todas las funcionalidades, garantizando la calidad del software.
 
-4. **🧪 Pruebas automatizadas**: Se implementaron pruebas E2E con Espresso que verificaron el correcto funcionamiento de las historias de usuario, como se evidencia en los resultados de la estrategia de pruebas.
+📝 Documentación detallada: Se actualizó la wiki con los resultados de las pruebas y optimizaciones, facilitando el seguimiento del progreso y las decisiones técnicas.
 
-5. **🔧 Gestión efectiva del repositorio**: Se configuró correctamente GitFlow y se generó el APK para facilitar la instalación en dispositivos físicos.
+🔄 Oportunidades de mejora
+A pesar de los logros, identificamos algunas áreas de mejora para la próxima iteración:
 
-### 🔄 Oportunidades de mejora
+⏱️ Distribución del trabajo: La carga de trabajo no fue completamente uniforme a lo largo de la iteración, con una concentración mayor de esfuerzo después del día 7.
 
-A pesar de los logros, identificamos algunas áreas de mejora para las próximas iteraciones:
+🔍 Profundidad en pruebas: Aunque se implementaron pruebas automatizadas, podríamos mejorar la cobertura y variedad de escenarios de prueba.
 
-1. **⏱️ Estimación de tareas**: Hubo cierta subestimación inicial del esfuerzo requerido para implementar las pruebas automatizadas, lo que generó una ligera presión en la última semana de la iteración.
+📱 Documentación de optimizaciones: Si bien documentamos las optimizaciones realizadas, podríamos mejorar el detalle y la estructura de esta documentación para facilitar su consulta y aplicación en futuras iteraciones.
 
-2. **💬 Comunicación**: Aunque utilizamos WhatsApp como medio principal de comunicación, en ocasiones la respuesta no fue tan rápida como se esperaba, especialmente durante los fines de semana.
-
-### 🎯 Acciones para la Iteración 2
-
+🎯 Acciones para la Iteración 3
 Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 
-1. **📏 Mejorar la precisión de las estimaciones**: Dedicar más tiempo a la planificación inicial y considerar la complejidad de las pruebas automatizadas.
+📅 Planificación más detallada: Dividir las tareas en incrementos más pequeños para distribuir mejor el trabajo a lo largo de toda la iteración.
 
-2. **📱 Optimizar la comunicación**: Establecer horarios específicos para actualizar el estado de las tareas y responder mensajes importantes dentro del equipo.
+🧪 Ampliar estrategia de pruebas: Incorporar pruebas de reconocimiento y evaluación de accesibilidad desde el inicio de la iteración.
+
+👥 Sesiones de trabajo colaborativo: Programar más sesiones de pair programming para resolver problemas complejos y compartir conocimiento sobre optimizaciones y buenas prácticas.
+
+📊 Monitoreo continuo: Realizar seguimiento diario del progreso para identificar desviaciones tempranamente y ajustar el plan según sea necesario.
+
+♿ Enfoque en accesibilidad: Dedicar tiempo específico a investigar y aplicar buenas prácticas de accesibilidad en todas las funcionalidades existentes y nuevas.
+
 
 # Evidencias de reunión
 [Acta 07](https://drive.google.com/file/d/1Njnp6pmlnwPtqq_YVuzBsvidgZfWRxxX/view)
