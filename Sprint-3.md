@@ -9,9 +9,9 @@
 
 Como se puede observar en el Burn Down Chart, el equipo mantuvo un ritmo de desarrollo diferente al ideal durante la iteración 2. Completamos las 3 historias de usuario planificadas (HU03, HU04 y HU05) junto con las optimizaciones y pruebas requeridas, alcanzando los 15 puntos estimados para esta iteración.
 
-La línea de progreso real muestra que durante los primeros días nos mantuvimos en los 15 puntos iniciales, dedicando tiempo a la investigación y configuración de las optimizaciones. A partir del día 7, comenzamos a avanzar con mayor velocidad, completando el trabajo de manera constante hasta finalizar todas las tareas justo al término de la iteración.
+La línea de progreso real muestra que durante los primeros días nos mantuvimos en los 15 puntos iniciales, dedicando tiempo a la investigación y configuración de las optimizaciones. A partir del día 7, comenzamos a avanzar con mayor velocidad, completando el trabajo de manera constante hasta finalizar todas las tareas justo al término de la iteración
 
-## 🔍 Texto Retrospectivo de la Iteración 1
+## 🔍 Texto Retrospectivo de la Iteración 2
 
 ### ✅ Logros
 
@@ -23,30 +23,19 @@ Durante la iteración 2, nuestro equipo logró implementar completamente las his
 
 🧪 Pruebas automatizadas robustas: Se implementaron pruebas E2E con Espresso para todas las funcionalidades, garantizando la calidad del software.
 
-📝 Documentación detallada: Se actualizó la wiki con los resultados de las pruebas y optimizaciones, facilitando el seguimiento del progreso y las decisiones técnicas.
-
 🔄 Oportunidades de mejora
 A pesar de los logros, identificamos algunas áreas de mejora para la próxima iteración:
 
 ⏱️ Distribución del trabajo: La carga de trabajo no fue completamente uniforme a lo largo de la iteración, con una concentración mayor de esfuerzo después del día 7.
 
-🔍 Profundidad en pruebas: Aunque se implementaron pruebas automatizadas, podríamos mejorar la cobertura y variedad de escenarios de prueba.
-
-📱 Documentación de optimizaciones: Si bien documentamos las optimizaciones realizadas, podríamos mejorar el detalle y la estructura de esta documentación para facilitar su consulta y aplicación en futuras iteraciones.
+📄 Documentación de optimizaciones: Aunque realizamos las micro-optimizaciones requeridas, no documentamos adecuadamente estos cambios en la wiki del proyecto, lo que dificulta el seguimiento y la aplicación de estas mejoras en futuras iteraciones.
 
 🎯 Acciones para la Iteración 3
 Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 
-📅 Planificación más detallada: Dividir las tareas en incrementos más pequeños para distribuir mejor el trabajo a lo largo de toda la iteración.
-
-🧪 Ampliar estrategia de pruebas: Incorporar pruebas de reconocimiento y evaluación de accesibilidad desde el inicio de la iteración.
-
-👥 Sesiones de trabajo colaborativo: Programar más sesiones de pair programming para resolver problemas complejos y compartir conocimiento sobre optimizaciones y buenas prácticas.
-
-📊 Monitoreo continuo: Realizar seguimiento diario del progreso para identificar desviaciones tempranamente y ajustar el plan según sea necesario.
+📝 Priorizar la documentación técnica: Asignar tiempo específico para documentar en la wiki todas las optimizaciones y decisiones técnicas importantes inmediatamente después de implementarlas.
 
 ♿ Enfoque en accesibilidad: Dedicar tiempo específico a investigar y aplicar buenas prácticas de accesibilidad en todas las funcionalidades existentes y nuevas.
-
 
 # Evidencias de reunión
 [Acta 07](https://drive.google.com/file/d/1Njnp6pmlnwPtqq_YVuzBsvidgZfWRxxX/view)
