@@ -38,7 +38,9 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 ♿ Enfoque en accesibilidad: Dedicar tiempo específico a investigar y aplicar buenas prácticas de accesibilidad en todas las funcionalidades existentes y nuevas.
 
 # Evidencias de reunión
+
 [Acta 07](https://drive.google.com/file/d/1Njnp6pmlnwPtqq_YVuzBsvidgZfWRxxX/view)
+[Acta 08](https://drive.google.com/file/d/1gHAYdcfn-WY1UnP0eXraWuGwgXqz3Bdz/view)
 
 # Diseño arquitectónico y estrategia de pruebas
 
