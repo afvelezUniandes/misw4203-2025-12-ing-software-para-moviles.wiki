@@ -61,4 +61,4 @@ También se evidencia su correcta ejecución por consola:
 
 ![image](https://github.com/user-attachments/assets/e6427046-2c78-4d5d-a301-7d40d5a06fca)
 
-No se evidencian issues en el desarrollo de la HU03, HU04 Y HU05.
+No se evidencian issues en el desarrollo de la HU06, HU07 Y HU08.
