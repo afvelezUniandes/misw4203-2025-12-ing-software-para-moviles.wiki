@@ -39,3 +39,23 @@ Para mejorar nuestro desempeño en la próxima iteración, proponemos:
 
 # Evidencias de reunión
 [Acta 07](https://drive.google.com/file/d/1Njnp6pmlnwPtqq_YVuzBsvidgZfWRxxX/view)
+
+# Diseño arquitectónico y estrategia de pruebas
+
+A manera general se tiene la siguiente arquitectura.
+
+![ArquitecturaGeneral](https://github.com/user-attachments/assets/e06f303f-289f-4dd8-af0b-e2736063b237)
+
+El diseño arquitectónico con sus diferentes diagramas y la estrategia está disponible en:
+
+- [Arquitectura y estrategia](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_garciaa1_uniandes_edu_co/EWSe0q6EgmdIvn-sN8ZyBcABTumZ_MzNvhvwddvMFSZT6g?e=yf5FfZ)
+
+Para la estrategia de pruebas se definieron casos de prueba de extremo a extremo haciendo uso de Espresso en Android Studio. A continuación se evidencia su funcionamiento y en el siguiente video:
+
+- [Video a Youtube](https://youtu.be/KksxJDNbE24)
+
+También se evidencia su correcta ejecución por consola:
+
+![image](https://github.com/user-attachments/assets/dcb38d28-b3d1-46a2-ac4f-b9175d0ae19b)
+
+No se evidencian issues en el desarrollo de la HU03, HU04 Y HU05.
