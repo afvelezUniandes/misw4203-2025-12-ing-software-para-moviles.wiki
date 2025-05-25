@@ -68,3 +68,6 @@ No se evidencian issues en el desarrollo de la HU06, HU07 Y HU08.
 El analisis de accesibilidad realizado se puede encontrar en el siguiente enlace:
 
 - [Analisis de accesibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_garciaa1_uniandes_edu_co/EbN3JoY5BRZEpUgV4ToS_3cBQ72p4jne6b5orPZoVLw7KQ?e=e4cFaQ)
+
+Los archivos o analisis realizados con la aplicación de accesibilidad de google se pueden encontrar en el siguiente zip:
+- [zip con el analisis de la app de Google](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_garciaa1_uniandes_edu_co/EZinC4xZvrlCmPMYWpuwj70BXz5bVkXLwE6SHkcktw8Tuw?e=uhsaBZ)
