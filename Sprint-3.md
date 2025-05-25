@@ -71,3 +71,37 @@ El analisis de accesibilidad realizado se puede encontrar en el siguiente enlace
 
 Los archivos o analisis realizados con la aplicación de accesibilidad de google se pueden encontrar en el siguiente zip:
 - [zip con el analisis de la app de Google](https://uniandes-my.sharepoint.com/:u:/g/personal/jd_garciaa1_uniandes_edu_co/EZinC4xZvrlCmPMYWpuwj70BXz5bVkXLwE6SHkcktw8Tuw?e=uhsaBZ)
+
+# 📱 Buenas Prácticas Implementadas en VinylWave
+
+## 🧠 Optimización de Memoria
+
+- **Lazy Loading**: Implementación de carga perezosa para componentes UI solo cuando son visibles en pantalla.
+- **Gestión eficiente de imágenes**: Uso de Coil con configuración de cache y redimensionado automático.
+- **ViewModels con alcance adecuado**: Asociados al ciclo de vida correcto para evitar fugas de memoria.
+- **Colecciones eficientes**: Uso de estructuras de datos inmutables y optimizadas para Compose.
+- **Dispose de recursos**: Liberación sistemática de recursos cuando no se necesitan.
+
+## ⚡ Prevención de ANRs
+
+- **Corrutinas para operaciones asíncronas**: Todas las operaciones de red y base de datos ejecutadas fuera del hilo principal.
+- **Estados UI gestionados eficientemente**: Implementación de StateFlow y SharedFlow para propagación de cambios.
+- **Throttling y debouncing**: En eventos de usuario como búsquedas o scrolling.
+- **Operaciones batch**: Agrupación de operaciones similares para reducir sobrecarga.
+- **Cancelación apropiada**: Todas las operaciones de larga duración son cancelables.
+
+## ♿ Mejoras de Accesibilidad
+
+- **Etiquetas semánticas**: Uso consistente de semantics y testTags en componentes Compose.
+- **ContentDescription detallado**: Para todas las imágenes y elementos visuales.
+- **Soporte de TalkBack**: Navegación completa de la aplicación mediante TalkBack.
+- **Tamaños de texto adaptables**: Compatibilidad con configuraciones de fuente grande del sistema.
+- **Contraste adecuado**: Verificación de ratio de contraste en todos los textos según pautas WCAG.
+- **Estados de error claros**: Mensajes descriptivos y acciones correctivas visibles.
+
+## 🧪 Testing Robusto
+
+- **Tests instrumentados**: Validación exhaustiva de flujos de usuario con Compose Testing.
+- **Patrones de espera**: Implementación de waitUntil para elementos asíncronos.
+- **Verificación de estados**: Comprobación de estados de UI en diferentes condiciones.
+- **Cobertura de casos extremos**: Tests para condiciones de red deficiente y memoria baja.
