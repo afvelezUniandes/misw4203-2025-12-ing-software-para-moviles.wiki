@@ -55,7 +55,7 @@ El diseño arquitectónico con sus diferentes diagramas y la estrategia está di
 
 Para la estrategia de pruebas se definieron casos de prueba de extremo a extremo haciendo uso de Espresso en Android Studio. A continuación se evidencia su funcionamiento y en el siguiente video:
 
-- [Video a Youtube](https://youtu.be/KksxJDNbE24)
+- [Video a Youtube](https://www.youtube.com/watch?v=abB_vHjlE34)
 
 También se evidencia su correcta ejecución por consola:
 
