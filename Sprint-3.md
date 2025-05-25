@@ -62,3 +62,9 @@ También se evidencia su correcta ejecución por consola:
 ![image](https://github.com/user-attachments/assets/e6427046-2c78-4d5d-a301-7d40d5a06fca)
 
 No se evidencian issues en el desarrollo de la HU06, HU07 Y HU08.
+
+# Analisis de accesibilidad
+
+El analisis de accesibilidad realizado se puede encontrar en el siguiente enlace:
+
+- [Analisis de accesibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_garciaa1_uniandes_edu_co/EbN3JoY5BRZEpUgV4ToS_3cBQ72p4jne6b5orPZoVLw7KQ?e=e4cFaQ)
