@@ -56,6 +56,6 @@ Para la estrategia de pruebas se definieron casos de prueba de extremo a extremo
 
 También se evidencia su correcta ejecución por consola:
 
-![image](https://github.com/user-attachments/assets/dcb38d28-b3d1-46a2-ac4f-b9175d0ae19b)
+![image](https://github.com/user-attachments/assets/e6427046-2c78-4d5d-a301-7d40d5a06fca)
 
 No se evidencian issues en el desarrollo de la HU03, HU04 Y HU05.
